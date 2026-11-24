@@ -1,0 +1,13 @@
+@use '../../styles/variables.scss' as *;
+
+.indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-xs + 2px;
+  padding: 2px $spacing-sm + 2px;
+  border-radius: $border-radius-pill;
+  background-color: $tint-blue;
+  color: $color-primary;
+  font-size: 12px;
+  font-weight: 600;
+}

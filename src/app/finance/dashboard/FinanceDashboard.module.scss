@@ -1,0 +1,115 @@
+@use '../../../styles/variables.scss' as *;
+@use '../../../styles/mixins.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.today {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $ink-secondary;
+  font-size: 13px;
+}
+
+.todayLabel {
+  display: block;
+  color: $ink-muted;
+  font-size: 12px;
+}
+
+.heroRow {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: $spacing-md;
+  align-items: stretch;
+
+  @media (max-width: 1180px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// The one number this dashboard leads with — same sans as everything else,
+// proportional figures, exactly one hero per view.
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: $spacing-sm;
+  padding: $spacing-xl;
+  border-radius: $border-radius-xl;
+  background: linear-gradient(135deg, #0b1a2e 0%, #17325a 100%);
+  color: #fff;
+  box-shadow: $shadow-md;
+}
+
+.heroLabel {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.heroValue {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.heroFoot {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+}
+
+.exportCopy {
+  margin-bottom: $spacing-md;
+  color: $ink-secondary;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.statRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: $spacing-md;
+
+  @media (max-width: 1180px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.scope {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.scopeRow {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: $spacing-md;
+  font-size: 13px;
+  line-height: 1.6;
+
+  dt {
+    color: $ink-primary;
+    font-weight: 600;
+  }
+
+  dd {
+    color: $ink-secondary;
+  }
+
+  @media (max-width: 720px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: $spacing-xs;
+  }
+}
+
+.spinner {
+  @include flexCenter;
+  min-height: 200px;
+}

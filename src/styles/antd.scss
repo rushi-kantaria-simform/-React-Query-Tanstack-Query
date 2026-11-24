@@ -1,0 +1,79 @@
+@use 'variables.scss' as *;
+
+// Ant Design ships its component rules inside :where(), which keeps their
+// specificity at zero — a plain class selector here wins without !important.
+
+.ant-card {
+  border: 1px solid $border-subtle;
+  border-radius: $border-radius-xl;
+  box-shadow: $shadow-sm;
+}
+
+.ant-card-head {
+  border-bottom: 1px solid $border-subtle;
+  padding: 0 $spacing-lg;
+}
+
+.ant-card-head-title {
+  color: $ink-primary;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.ant-btn {
+  border-radius: $border-radius-lg;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.ant-btn-lg {
+  height: 42px;
+  padding-inline: $spacing-md + 2px;
+}
+
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-input-number,
+.ant-picker,
+.ant-select .ant-select-selector {
+  border-radius: $border-radius-lg;
+}
+
+.ant-tag {
+  border-radius: $border-radius-pill;
+  font-weight: 500;
+  padding-inline: 10px;
+}
+
+// Tables: a quiet header, hairline row rules, and a subtle hover so long
+// lists stay readable.
+.ant-table-thead > tr > th.ant-table-cell {
+  background-color: #f8fafc;
+  color: $ink-secondary;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-bottom: 1px solid $border-subtle;
+}
+
+.ant-table-tbody > tr > td.ant-table-cell {
+  border-bottom: 1px solid $border-subtle;
+  color: $ink-primary;
+}
+
+.ant-table-tbody > tr:last-child > td.ant-table-cell {
+  border-bottom: 0;
+}
+
+.ant-table-wrapper .ant-table-pagination.ant-pagination {
+  margin: $spacing-md $spacing-lg;
+}
+
+.ant-descriptions-item-label {
+  color: $ink-muted;
+}
+
+.ant-empty-description {
+  color: $ink-muted;
+}

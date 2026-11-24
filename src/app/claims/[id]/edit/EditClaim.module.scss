@@ -1,0 +1,30 @@
+@use '../../../../styles/mixins.scss' as *;
+@use '../../../../styles/variables.scss' as *;
+
+.page {
+  @include flexCenter;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+}
+
+.footer {
+  @include flexBetween;
+  margin-top: $spacing-lg;
+}
+
+.actions {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.spinner {
+  @include flexCenter;
+  min-height: 60vh;
+}
+
+.notice {
+  margin-bottom: $spacing-lg;
+}

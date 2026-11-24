@@ -1,0 +1,19 @@
+@use '../styles/mixins.scss' as *;
+@use '../styles/variables.scss' as *;
+
+.container {
+  @include flexCenter;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: $spacing-xl;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: $spacing-sm !important;
+}
+
+.subtitle {
+  margin-bottom: $spacing-lg !important;
+  color: rgba(0, 0, 0, 0.45);
+}

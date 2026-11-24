@@ -1,0 +1,64 @@
+@use '../../../styles/variables.scss' as *;
+@use '../../../styles/mixins.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.levelBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px $spacing-sm + 2px;
+  border-radius: $border-radius-pill;
+  background-color: $tint-violet;
+  color: #5b46c9;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.today {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $ink-secondary;
+  font-size: 13px;
+}
+
+.todayLabel {
+  display: block;
+  color: $ink-muted;
+  font-size: 12px;
+}
+
+.statRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: $spacing-md;
+
+  @media (max-width: 1180px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.chartRow {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: $spacing-md;
+  align-items: start;
+
+  @media (max-width: 1180px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.spinner {
+  @include flexCenter;
+  min-height: 200px;
+}

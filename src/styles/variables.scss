@@ -1,0 +1,66 @@
+// Brand / UI accents (also what Ant Design paints its primary controls with)
+$color-primary: #1677ff;
+$color-primary-soft: #eaf2ff;
+$color-success: #52c41a;
+$color-warning: #faad14;
+$color-danger: #ff4d4f;
+
+// Data-visualisation palette. Validated with the dataviz palette checker
+// against the white card surface: series blue passes every check; the three
+// status hues clear CVD and normal-vision separation, and the light warning
+// step is carried by its legend label + value (never colour alone).
+$viz-series: #2a78d6;
+$viz-series-soft: rgba(42, 120, 214, 0.1);
+$viz-good: #0ca30c;
+$viz-warning: #fab219;
+$viz-critical: #d03b3b;
+$viz-grid: #e1e0d9;
+$viz-axis: #c3c2b7;
+$viz-ink-muted: #898781;
+
+// Surfaces
+$color-surface: #ffffff;
+$color-plane: #f4f6fa;
+$color-sidebar: #0b1a2e;
+$color-sidebar-deep: #071223;
+$color-sidebar-hover: rgba(255, 255, 255, 0.08);
+$color-sidebar-ink: rgba(255, 255, 255, 0.72);
+
+// Ink
+$ink-primary: #101828;
+$ink-secondary: #475467;
+$ink-muted: #8a94a6;
+
+// Lines
+$border-subtle: #eaecf0;
+$border-strong: #d7dce5;
+
+// Soft tints for stat accents
+$tint-blue: #eaf2ff;
+$tint-amber: #fff5e5;
+$tint-green: #e7f7ec;
+$tint-red: #fdecec;
+$tint-violet: #f0edfd;
+
+// Border radius
+$border-radius-base: 6px;
+$border-radius-lg: 8px;
+$border-radius-sm: 4px;
+$border-radius-xl: 14px;
+$border-radius-pill: 999px;
+
+// Elevation
+$shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+$shadow-md: 0 4px 16px rgba(16, 24, 40, 0.08);
+
+// Layout
+$layout-header-height: 64px;
+$layout-sider-width: 250px;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 40px;

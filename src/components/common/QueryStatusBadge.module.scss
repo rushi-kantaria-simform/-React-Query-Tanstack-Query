@@ -1,0 +1,14 @@
+@use '../../styles/variables.scss' as *;
+
+.badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: $spacing-xs;
+  cursor: help;
+
+  :global(.ant-tag) {
+    margin-inline-end: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,6 @@
+@use '../../styles/mixins.scss' as *;
+
+.spinner {
+  @include flexCenter;
+  min-height: 100vh;
+}

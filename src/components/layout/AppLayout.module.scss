@@ -1,0 +1,25 @@
+@use '../../styles/variables.scss' as *;
+
+.layout {
+  min-height: 100vh;
+}
+
+.sider {
+  background: transparent; // SidebarShell paints its own gradient
+}
+
+.main {
+  background-color: $color-plane;
+}
+
+.content {
+  padding: $spacing-lg;
+}
+
+// The plane is the background now — each block on it brings its own white
+// card, so dashboards read as a set of panels rather than one flat sheet.
+.contentInner {
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: calc(100vh - #{$layout-header-height} - #{$spacing-lg} * 2);
+}

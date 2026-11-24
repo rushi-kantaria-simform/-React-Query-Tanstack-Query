@@ -1,0 +1,29 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.layout {
+  min-height: 100vh;
+}
+
+.sider {
+  background: transparent; // SidebarShell paints its own gradient
+}
+
+.main {
+  background-color: $color-plane;
+}
+
+.content {
+  padding: $spacing-lg;
+}
+
+.contentInner {
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: calc(100vh - #{$layout-header-height} - #{$spacing-lg} * 2);
+}
+
+.spinner {
+  @include flexCenter;
+  min-height: 100vh;
+}

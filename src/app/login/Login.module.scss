@@ -1,0 +1,23 @@
+@use '../../styles/mixins.scss' as *;
+@use '../../styles/variables.scss' as *;
+
+.container {
+  @include flexCenter;
+  min-height: 100vh;
+  padding: $spacing-md;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: $spacing-lg !important;
+}
+
+.footer {
+  @include flexCenter;
+  margin-top: $spacing-md;
+}

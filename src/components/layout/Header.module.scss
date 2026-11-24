@@ -1,0 +1,60 @@
+@use '../../styles/mixins.scss' as *;
+@use '../../styles/variables.scss' as *;
+
+.header {
+  @include flexBetween;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: $layout-header-height;
+  padding: 0 $spacing-lg;
+  background-color: $color-surface;
+  border-bottom: 1px solid $border-subtle;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm + 4px;
+}
+
+.title {
+  color: $ink-primary;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm + 2px;
+}
+
+.avatar {
+  @include flexCenter;
+  width: 36px;
+  height: 36px;
+  border-radius: $border-radius-pill;
+  background-color: $tint-blue;
+  color: $color-primary;
+  font-size: 14px;
+  font-weight: 650;
+  flex-shrink: 0;
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.name {
+  color: $ink-primary;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.role {
+  color: $ink-muted;
+  font-size: 12px;
+}

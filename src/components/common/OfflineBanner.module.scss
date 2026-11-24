@@ -1,0 +1,11 @@
+@use '../../styles/variables.scss' as *;
+
+.banner {
+  position: fixed;
+  top: $spacing-md;
+  left: 50%;
+  z-index: 1900;
+  max-width: calc(100vw - #{$spacing-xl});
+  transform: translateX(-50%);
+  box-shadow: $shadow-md;
+}

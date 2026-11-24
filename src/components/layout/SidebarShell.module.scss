@@ -1,0 +1,126 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: $spacing-lg $spacing-md;
+  background: linear-gradient(180deg, $color-sidebar 0%, $color-sidebar-deep 100%);
+  // The sidebar stretches to the full page height, so Logout (pinned to its
+  // bottom) is the first fully-visible element when you're scrolled to the
+  // bottom - and Chrome picks it as the scroll anchor. Every page of rows the
+  // approval queue appends then pushes Logout down, Chrome scrolls to follow
+  // it, the infinite-scroll sentinel never leaves the screen, and ONE scroll
+  // loads the entire queue (40,000 claims in the dev database). Nothing in
+  // here should ever anchor the page's scroll position.
+  overflow-anchor: none;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm + 2px;
+  padding: 0 $spacing-sm $spacing-lg;
+}
+
+.brandMark {
+  @include flexCenter;
+  width: 36px;
+  height: 36px;
+  border-radius: $border-radius-lg;
+  background-color: $color-primary;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brandName {
+  @include textEllipsis;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.brandRole {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.navItem,
+.logout {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm + 2px;
+  width: 100%;
+  padding: 10px $spacing-sm + 2px;
+  border: 0;
+  border-radius: $border-radius-lg;
+  background-color: transparent;
+  color: $color-sidebar-ink;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+
+  &:hover {
+    background-color: $color-sidebar-hover;
+    color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.6);
+    outline-offset: 2px;
+  }
+}
+
+.navItemActive {
+  background-color: $color-primary;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(22, 119, 255, 0.35);
+
+  &:hover {
+    background-color: $color-primary;
+  }
+}
+
+.navIcon {
+  @include flexCenter;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.logout {
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  padding-top: $spacing-md;
+  padding-bottom: $spacing-md;
+  margin-bottom: 0;
+
+  &:hover {
+    background-color: transparent;
+    color: #ff9c9c;
+  }
+}

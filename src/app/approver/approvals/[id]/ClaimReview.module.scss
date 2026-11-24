@@ -1,0 +1,13 @@
+@use '../../../../styles/mixins.scss' as *;
+@use '../../../../styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.spinner {
+  @include flexCenter;
+  min-height: 60vh;
+}

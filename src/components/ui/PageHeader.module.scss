@@ -1,0 +1,34 @@
+@use '../../styles/variables.scss' as *;
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: $spacing-lg;
+  flex-wrap: wrap;
+}
+
+.headings {
+  min-width: 0;
+}
+
+.title {
+  color: $ink-primary;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  margin-top: $spacing-xs;
+  color: $ink-secondary;
+  font-size: 14px;
+}
+
+.aside {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  flex-wrap: wrap;
+}

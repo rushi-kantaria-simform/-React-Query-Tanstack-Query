@@ -1,0 +1,31 @@
+@use '../../styles/variables.scss' as *;
+
+.track {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2000;
+  height: 3px;
+  overflow: hidden;
+  background-color: rgba($color-primary, 0.15);
+  pointer-events: none;
+}
+
+.bar {
+  width: 35%;
+  height: 100%;
+  border-radius: 0 $border-radius-sm $border-radius-sm 0;
+  background-color: $color-primary;
+  animation: slide 1s ease-in-out infinite;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(300%);
+  }
+}

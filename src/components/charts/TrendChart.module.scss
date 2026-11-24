@@ -1,0 +1,129 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.wrapper {
+  width: 100%;
+}
+
+.plot {
+  position: relative;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+
+  &:focus-visible {
+    outline: 2px solid $color-primary;
+    outline-offset: 4px;
+    border-radius: $border-radius-lg;
+  }
+}
+
+.gridline {
+  stroke: $viz-grid;
+  stroke-width: 1;
+}
+
+.baseline {
+  stroke: $viz-axis;
+  stroke-width: 1;
+}
+
+.axisLabel {
+  fill: $viz-ink-muted;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.area {
+  fill: $viz-series-soft;
+}
+
+.line {
+  fill: none;
+  stroke: $viz-series;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+// 2px surface ring keeps the marker legible where it sits on the line.
+.marker {
+  fill: $viz-series;
+  stroke: $color-surface;
+  stroke-width: 2;
+}
+
+// Text wears ink tokens, never the series colour — the marker beside it
+// carries the identity.
+.endLabel {
+  fill: $ink-primary;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.crosshair {
+  stroke: $viz-axis;
+  stroke-width: 1;
+}
+
+.hitBand {
+  fill: transparent;
+}
+
+.tooltip {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: $spacing-sm $spacing-md;
+  background-color: $color-surface;
+  border: 1px solid $border-subtle;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-md;
+  transform: translateX(-50%);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.tooltipValue {
+  color: $ink-primary;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.tooltipLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: $ink-secondary;
+  font-size: 12px;
+}
+
+// A short stroke keys the series — a filled box would be data-weight ink
+// doing a label's job.
+.tooltipKey {
+  width: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: $viz-series;
+}
+
+.empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $ink-muted;
+  font-size: 13px;
+}
+
+.srOnly {
+  @include srOnly;
+}

@@ -1,0 +1,5 @@
+export const USER_ROLES = {
+  CLAIMANT: 'CLAIMANT',
+  APPROVER: 'APPROVER',
+  FINANCE: 'FINANCE',
+};

@@ -1,0 +1,109 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/mixins.scss' as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+// The 2px gap is the surface showing through — never a stroke around the
+// segments, which would add ink that isn't data.
+.bar {
+  display: flex;
+  gap: 2px;
+  background-color: $color-surface;
+}
+
+.hit {
+  @include flexCenter;
+  min-width: 6px;
+  height: 24px; // hit target, not the mark
+  cursor: default;
+
+  &:focus-visible {
+    outline: 2px solid $color-primary;
+    outline-offset: 2px;
+    border-radius: $border-radius-sm;
+  }
+}
+
+.segment {
+  display: block;
+  width: 100%;
+  height: 14px;
+  background-color: currentcolor;
+}
+
+.hit:first-child .segment {
+  border-top-left-radius: $border-radius-sm;
+  border-bottom-left-radius: $border-radius-sm;
+}
+
+.hit:last-child .segment {
+  border-top-right-radius: $border-radius-sm;
+  border-bottom-right-radius: $border-radius-sm;
+}
+
+.emptyBar {
+  @include flexCenter;
+  height: 24px;
+  border-radius: $border-radius-sm;
+  background-color: #f2f4f7;
+}
+
+.emptyLabel {
+  color: $ink-muted;
+  font-size: 12px;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  font-size: 14px;
+}
+
+.legendIcon {
+  @include flexCenter;
+  color: currentcolor;
+  font-size: 13px;
+}
+
+.legendLabel {
+  color: $ink-secondary;
+}
+
+// Text stays in ink tokens; the coloured icon beside it carries identity.
+.legendValue {
+  margin-left: auto;
+  color: $ink-primary;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.legendShare {
+  min-width: 42px;
+  color: $ink-muted;
+  font-size: 13px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.good {
+  color: $viz-good;
+}
+
+.warning {
+  color: $viz-warning;
+}
+
+.critical {
+  color: $viz-critical;
+}

@@ -1,0 +1,32 @@
+@use '../../../styles/mixins.scss' as *;
+@use '../../../styles/variables.scss' as *;
+
+.card {
+  max-width: 900px;
+}
+
+.title {
+  margin-bottom: $spacing-xs !important;
+}
+
+.controls {
+  margin: $spacing-lg 0;
+}
+
+.exportButton {
+  background-color: $color-success;
+  border-color: $color-success;
+
+  &:hover {
+    background-color: #46a316 !important;
+    border-color: #46a316 !important;
+  }
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding-top: $spacing-md;
+}

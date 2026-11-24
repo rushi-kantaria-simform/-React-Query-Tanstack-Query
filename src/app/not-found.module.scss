@@ -1,0 +1,6 @@
+@use '../styles/mixins.scss' as *;
+
+.container {
+  @include flexCenter;
+  min-height: 100vh;
+}

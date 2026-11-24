@@ -1,0 +1,19 @@
+@use '../../../styles/mixins.scss' as *;
+@use '../../../styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.spinner {
+  @include flexCenter;
+  min-height: 60vh;
+}
+
+// A receipt that is still uploading, rendered from the mutation's variables
+// (useMutationState) until the refetched list contains the real row.
+.pendingReceipt {
+  opacity: 0.55;
+}

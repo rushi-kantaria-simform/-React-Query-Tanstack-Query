@@ -1,0 +1,36 @@
+@use '../../styles/variables.scss' as *;
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+}
+
+.gridHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 2fr auto;
+  gap: $spacing-sm;
+  font-weight: 600;
+  padding: 0 $spacing-xs;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.gridRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 2fr auto;
+  gap: $spacing-sm;
+  align-items: start;
+}
+
+.cell {
+  width: 100%;
+}
+
+.cellItem {
+  margin-bottom: 0 !important;
+}
+
+.removeButton {
+  margin-top: 4px;
+}

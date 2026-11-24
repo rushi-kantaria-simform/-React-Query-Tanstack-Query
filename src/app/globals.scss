@@ -1,0 +1,11 @@
+@use '../styles/reset.scss';
+@use '../styles/variables.scss' as *;
+@use '../styles/antd.scss';
+
+html,
+body {
+  background-color: $color-plane;
+  color: $ink-primary;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

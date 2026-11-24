@@ -1,0 +1,15 @@
+@use '../../../styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+// Doubles as the IntersectionObserver sentinel for infinite scroll. (See
+// SidebarShell.module.scss for why it once kept firing after one scroll.)
+.loadMore {
+  display: flex;
+  justify-content: center;
+  padding: $spacing-md;
+}
